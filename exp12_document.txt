@@ -1,0 +1,7 @@
+Experiment 12 Documentation
+
+Aim:
+AI Lab Experiment 12
+
+Procedure:
+Run the Flask application.

@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Experiment 11</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Experiment 11</h1>
+</header>
+
+<div class="container">
+
+<section>
+<h2>Aim</h2>
+<p>This experiment demonstrates AI Lab Experiment 11 implementation.</p>
+</section>
+
+<section>
+<h2>Theory</h2>
+<p>Machine learning web systems combine frontend interfaces with backend APIs that perform predictions or data processing.</p>
+</section>
+
+<section>
+<h2>Software Requirements</h2>
+<ul>
+<li>Python</li>
+<li>Flask</li>
+<li>VS Code</li>
+<li>Browser</li>
+</ul>
+</section>
+
+<section>
+<h2>Example Code</h2>
+
+<pre>
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Experiment 11 running"
+
+if __name__ == "__main__":
+    app.run(debug=True)
+</pre>
+
+</section>
+
+<section>
+<h2>Run Program</h2>
+
+<pre>
+python -m venv venv
+venv\Scripts\activate
+pip install flask
+python app.py
+</pre>
+
+</section>
+
+<section>
+<h2>Download Experiment Document</h2>
+
+<a href="exp11_document.txt" download>
+<button>Download Document</button>
+</a>
+
+</section>
+
+</div>
+
+</body>
+</html>

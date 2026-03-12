@@ -1,0 +1,7 @@
+Experiment 6 Documentation
+
+Aim:
+AI Lab Experiment 6
+
+Procedure:
+Run the Flask application.

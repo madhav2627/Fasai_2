@@ -1,0 +1,7 @@
+Experiment 2 Documentation
+
+Aim:
+AI Lab Experiment 2
+
+Procedure:
+Run the Flask application.

@@ -1,0 +1,7 @@
+Experiment 14 Documentation
+
+Aim:
+AI Lab Experiment 14
+
+Procedure:
+Run the Flask application.
